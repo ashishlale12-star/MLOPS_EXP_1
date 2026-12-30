@@ -105,7 +105,7 @@ The following operations are performed:
 
 ## Conclusion
 
-This project provides an opportunity to explore IPL match statistics and understand how Data Analytics and Machine Learning can be applied to sports data. Through data visualization and statistical analysis, meaningful insights can be extracted regarding team performances, toss decisions, venues, and match outcomes.
+
 
 Additionally, the project demonstrates the basic MLOps workflow using Git and GitHub, providing practical experience in version control, repository management, and collaborative development.
 
@@ -113,3 +113,4 @@ Additionally, the project demonstrates the basic MLOps workflow using Git and Gi
 
 - Sanskar Mali
 - Parth Mandilwar
+- Ashish Lale
