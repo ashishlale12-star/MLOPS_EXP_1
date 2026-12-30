@@ -1,19 +1,22 @@
-# IPL Match Analysis (ML Ops Practical)
+# IPL Match Analysis (MLOps Practical)
 
 ## Project Overview
 
-This project focuses on analyzing Indian Premier League (IPL) cricket match data using data analytics and Machine Learning techniques. The dataset contains information about IPL matches, including teams, venues, toss decisions, match results, player performances, and umpires.
+This project focuses on analyzing Indian Premier League (IPL) cricket match data using Data Analytics and Machine Learning techniques. The dataset contains information about IPL matches, including teams, venues, toss decisions, match results, player performances, and umpires.
 
-The project aims to understand match trends, team performance, and factors that influence match outcomes.
+The main objective is to extract meaningful insights from historical IPL match data, identify performance trends, and understand the factors that may influence match outcomes.
+
+The project also demonstrates basic MLOps practices, including version control and project management using Git and GitHub.
 
 ## Project Goals
 
 - Analyze IPL match statistics across different seasons.
 - Identify the most successful teams based on match victories.
-- Analyze the impact of toss decisions on match results.
-- Identify popular venues and their match trends.
-- Study player-of-the-match performances.
-- Explore factors influencing match outcomes.
+- Study the relationship between toss decisions and match results.
+- Identify popular cricket venues and their match trends.
+- Analyze Player of the Match award distributions.
+- Compare the performance of teams batting first and second.
+- Explore factors that influence match outcomes.
 - Understand Git and GitHub version control as part of the MLOps workflow.
 
 ## Dataset Overview
@@ -23,6 +26,7 @@ The project aims to understand match trends, team performance, and factors that 
 - **Domain:** Sports Analytics / Cricket
 - **Data Type:** Structured Tabular Data
 - **Total Columns:** 20
+- **Data Format:** CSV
 
 ## Dataset Features
 
@@ -56,38 +60,56 @@ The project aims to understand match trends, team performance, and factors that 
 - NumPy
 - Matplotlib
 - Seaborn
+- Scikit-learn
 - Machine Learning
 - Git
 - GitHub
+- Jupyter Notebook
 
 ## Possible Analysis
 
 1. Total matches played in each IPL season.
-2. Most successful IPL teams.
-3. Most frequently used cricket venues.
+2. Identification of the most successful IPL teams.
+3. Analysis of the most frequently used cricket venues.
 4. Toss-winning teams and their match-winning percentage.
-5. Batting first vs batting second performance.
-6. Most Player of the Match awards.
+5. Comparison of batting first vs batting second performance.
+6. Identification of players with the most Player of the Match awards.
 7. Distribution of match-winning margins.
+8. Analysis of team performance across different IPL seasons.
+9. Study of Super Over matches and their frequency.
+10. Visualization of IPL match trends using graphs and charts.
 
 ## Version Control and Collaboration
 
-Git and GitHub are used to manage and track project changes.
+Git and GitHub are used to manage, track, and maintain project changes.
 
 The following operations are performed:
 
-- Creating a GitHub repository.
-- Uploading the IPL dataset.
-- Cloning the repository.
-- Creating separate branches.
-- Tracking and committing changes.
-- Pushing changes to GitHub.
+- Creating and managing a GitHub repository.
+- Uploading the IPL dataset and project files.
+- Cloning the repository to a local system.
+- Creating and managing separate branches.
+- Tracking and committing project changes.
+- Pushing local changes to GitHub.
 - Collaborating through Pull Requests.
+- Maintaining project history using Git.
+
+## Expected Outcomes
+
+- Understand historical IPL match statistics.
+- Identify important trends in team and player performances.
+- Develop data analysis and visualization skills.
+- Understand the application of Machine Learning in sports analytics.
+- Gain practical experience with Git and GitHub.
+- Learn the fundamentals of version control and MLOps.
 
 ## Conclusion
 
-This project provides an opportunity to explore IPL match statistics and understand how data analytics and Machine Learning can be applied to sports data. It also demonstrates the basic MLOps workflow using Git and GitHub.
+This project provides an opportunity to explore IPL match statistics and understand how Data Analytics and Machine Learning can be applied to sports data. Through data visualization and statistical analysis, meaningful insights can be extracted regarding team performances, toss decisions, venues, and match outcomes.
+
+Additionally, the project demonstrates the basic MLOps workflow using Git and GitHub, providing practical experience in version control, repository management, and collaborative development.
 
 ## Contributors
 
 - Sanskar Mali
+- Parth Mandilwar
